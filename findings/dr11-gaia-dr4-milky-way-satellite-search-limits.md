@@ -1,10 +1,10 @@
 ---
 id: dr11-gaia-dr4-milky-way-satellite-search-limits
 name: "DR11 + Gaia DR4 Milky Way satellite search over 21,700 deg²: limits, and a test of Skydex-Pup1"
-short_description: "All 5,901 uncatalogued DECam overdensities in 21,700 deg² tested with Gaia DR4: no satellite beyond false-pass rate"
+short_description: "All 5,902 uncatalogued DECam overdensities in 21,700 deg² tested with Gaia DR4: no satellite beyond false-pass rate"
 claim: >-
   A matched-filter old-isochrone search of 21,700 deg² of Legacy Surveys DR11 south (DECam, |b| > 15°) followed by
-  a Gaia DR4 proper-motion coherence test of all 5,901 uncatalogued imaging peaks at ≥ 5.5σ finds no new Milky Way
+  a Gaia DR4 proper-motion coherence test of all 5,902 uncatalogued imaging peaks at ≥ 5.5σ finds no new Milky Way
   satellite beyond the false-pass rate measured on field controls. 265 peaks pass; 131 are explained by catalogued
   structures. At |b| > 30° the 13 unexplained passes match the 13.5 expected from controls, and at |b| < 30° the
   pass rate (4.4%) is no higher than the control rate (4/58). Imaging completeness is ≥ 0.94 for M_V ≤ −4 out to
@@ -22,7 +22,7 @@ viewer: figure
 images:
   figure: findings/assets/dr11-gaia-dr4-milky-way-satellite-search-limits/figure.webp
   figure_caption: >-
-    Top left: the 5,901 Gaia-tested imaging peaks (grey) in Galactic coordinates, with Gaia DR4 passes colour-coded
+    Top left: the 5,902 Gaia-tested imaging peaks (grey) in Galactic coordinates, with Gaia DR4 passes colour-coded
     by vetting outcome and known systems (green = pass). Top right: DR11 g-band counts within 1.2′ of Skydex-Pup1
     (black) against the 15–30′ background (grey) and the background plus an old cluster scaled to the observed
     bright excess (dashed). Bottom: imaging completeness from 1,600 injected satellites at three distance ranges.
@@ -39,10 +39,10 @@ summary_rows:
   value: 21,700 deg² of DR11 south, |b| > 15°
   dim: 1,155 sweeps; psfdepth g ≥ 24.0, r ≥ 23.5; LMC, SMC, M31, Sgr core masked
 - label: imaging peaks
-  value: 5,901 uncatalogued at ≥ 5.5σ
+  value: 5,902 uncatalogued at ≥ 5.5σ
   dim: distance moduli 16–23, apertures 1.5–12′; known systems 47/81 recovered
 - label: Gaia DR4 test
-  value: 265 / 5,901 pass
+  value: 265 / 5,902 pass
   dim: known systems 27/62; field controls 7/300 (3/242 at |b| > 30°)
 - label: vetting
   value: 131 explained · 103 wide · 31 compact unexplained
@@ -57,12 +57,12 @@ reproduce:
   command: "See repo README: src/search.py (matched filter per nside-8 patch), src/pmstage.py (Gaia DR4 test), src/classify.py, src/pup1_check.py"
   files:
   - path: findings/code/dr11-gaia-dr4-milky-way-satellite-search-limits/peaks_gaia_test.csv
-    label: All 5,901 imaging peaks with distance modulus, aperture, significance and Gaia DR4 p-values
+    label: All 5,902 imaging peaks with distance modulus, aperture, significance and Gaia DR4 p-values
   - path: findings/code/dr11-gaia-dr4-milky-way-satellite-search-limits/gaia_passes_vetted.csv
     label: The 265 Gaia passes with vetting columns (streams, galaxies, clusters, SIMBAD, dust) and tier
   - path: findings/code/dr11-gaia-dr4-milky-way-satellite-search-limits/known_systems_recovery.csv
     label: Known systems in the footprint, imaging significance and Gaia DR4 test
-  repo: https://github.com/RichardAtCT/bm-search/tree/claude/project-thread-8mnx2t/hunts/mw-satellites
+  repo: https://github.com/RichardAtCT/bm-search/tree/31171388d0d8bfdbb5d2c5dcb02e4460d045e0ba/hunts/mw-satellites
   data_inputs: >-
     Legacy Surveys DR11 south sweeps 11.0 (NERSC portal; TYPE = PSF stars); Gaia DR4 via the GAVO gaia.dr4lite TAP
     mirror and the ESA archive; MIST v1.2 isochrone ([Fe/H] = −2, 12.6 Gyr, DECam); LVDB (git 611cc0e, 2026-12-14);
